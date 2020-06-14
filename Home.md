@@ -1,4 +1,5 @@
-## Las siguientes paginas corresponden al orden de las actividades del cuadrante 1
+# Home
+Las siguientes paginas corresponden al orden de las actividades del cuadrante 1
 
 ***
 
