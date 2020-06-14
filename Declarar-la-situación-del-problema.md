@@ -1,5 +1,7 @@
 # Declaración del problema
 
+***
+
 Se ha observado en la ciudad de Medellín, que los tenderos (dueños de
 tiendas barriales) y negocios independientes aún usan una libreta para llevar la
 cuenta de los ingresos y gastos del negocio, esto representa un problema, ya
