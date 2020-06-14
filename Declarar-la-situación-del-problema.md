@@ -1,4 +1,4 @@
-                     # Declaración del problema
+# Declaración del problema
 
 Se ha observado en la ciudad de Medellín, que los tenderos (Dueños de
 tiendas barriales) y negocios independientes aún usan una libreta para llevar la
