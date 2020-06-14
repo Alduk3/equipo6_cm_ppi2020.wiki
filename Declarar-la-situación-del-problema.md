@@ -14,4 +14,5 @@ y tecnologías en su vida y esto es una problemática que se ha vuelto común
 que no parece interesar.
 
 
+
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)
