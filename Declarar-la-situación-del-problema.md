@@ -10,3 +10,6 @@ exactos por algún tipo de inconveniente, esto demuestra la desmodernización
 constante presente en los tenderos e independientes en materia de aplicativos
 y tecnologías en su vida y esto es una problemática que se ha vuelto común
 que no parece interesar.
+
+
+[Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)
