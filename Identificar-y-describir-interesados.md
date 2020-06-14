@@ -3,7 +3,7 @@
 ***
 
 ![](https://i.ibb.co/d7dfYbT/Imagen-de-interesados-del-proyecto.jpg)
-![](https://i.ibb.co/CtMh7x3/tendero.png)
+![](https://i.ibb.co/74v89Ks/T.png)
 ![](https://i.ibb.co/0fCDGqP/PA.png)
 ![](https://i.ibb.co/FbFZFV0/3.png)
 ![](https://i.ibb.co/Wsmskj0/2.png)
