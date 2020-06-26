@@ -5,7 +5,7 @@
 ***
 ## Validación con usuarios cuadrante 1:
 
-![](https://i.ibb.co/wJCH6jC/Anotaci-n-2020-06-26-082147.png)
+![](https://i.ibb.co/fqVtF0r/Anotaci-n-2020-06-26-091257.png)
 ![](https://i.ibb.co/7XLC8vx/Anotaci-n-2020-06-26-082245.png)
 ![](https://i.ibb.co/18L0901/Anotaci-n-2020-06-26-082338.png)
 ![](https://i.ibb.co/NNNqTm7/Anotaci-n-2020-06-26-082421.png)
