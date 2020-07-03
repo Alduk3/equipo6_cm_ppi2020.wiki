@@ -2,7 +2,7 @@
 
 ***
 
-![](https://i.ibb.co/sRzFJtw/Espina-de-pesacado.png)
+![](https://i.ibb.co/CwtM5Ws/Anotaci-n-2020-07-03-094431.png)
 
 
 
