@@ -20,25 +20,25 @@
 
 * Visualizar el precio de los artículos.
 
-* Manejar las cantidades de cada producto.
+* Manejar las cantidades de cada producto gestionando (agregando y quitando cantidades).
 
 ## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Criterios de aceptación
 
-* Presentar un informe de los apuntes del usuario en un apartado de la plataforma móvil.
+* Presentar un informe de los apuntes recientes del usuario al ingresar a la plataforma móvil si es que con anterioridad ingresó.
 
 * Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos).
 
 * Guardar los datos personales registrados por el usuario.
 
-## "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
+## "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
 ### Criterios de aceptación
 
 * Registrar el nombre y la contraseña.
 
-* Visualizar contraseña para mayor seguridad.
+* Visualizar contraseña para mayor seguridad en caso tal de que quiere verla si está bien escrita antes de confirmar la cuenta.
 
 * Guardar los datos de usuario y contraseña.
 .
@@ -48,11 +48,11 @@
 
 ### Criterios de aceptación
 
-* Mostrar el nombre que el usuario eligió para registrarse
+* Mostrar el nombre que el usuario eligió para registrarse.
 
-* Ingresar automáticamente sin necesidad de volver a ingresar el usuario.
+* Visualizar los datos (productos que se están agotando y las nota o apuntes recientes) registrados en la aplicación.
 
-* Dar soporte a la privacidad de usuarios
+* Dar soporte a la privacidad de usuarios.
 
 ## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
