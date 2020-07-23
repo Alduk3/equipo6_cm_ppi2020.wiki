@@ -12,9 +12,9 @@
 
 # Criterios de aceptación de las historias de usuario
 
-"Como tendero quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local)"
+## "Como tendero quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local)"
 
-## Criterios de aceptación
+### Criterios de aceptación
 
 * Visualizar cada artículo mediante una foto que el usuario toma en su dispositivo móvil o la sube desde su galería de fotos.
 
@@ -22,9 +22,9 @@
 
 * Manejar las cantidades de cada producto.
 
-"Como tendero quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)."
+## "Como tendero quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)."
 
-## Criterios de aceptación
+### Criterios de aceptación
 
 * Presentar un informe de los apuntes del usuario en un apartado de la plataforma móvil.
 
@@ -34,7 +34,7 @@
 
 "Como tendero necesito registrarme para poder ser parte de la plataforma móvil."
 
-## Criterios de aceptación
+### Criterios de aceptación
 
 * Registrar el nombre y la contraseña.
 
@@ -44,9 +44,9 @@
 .
 * Visualizar la contraseña con puntos.
 
-"Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos dentro de ella."
+## "Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos dentro de ella."
 
-## Criterios de aceptación
+### Criterios de aceptación
 
 * Mostrar el nombre que el usuario eligió para registrarse
 
@@ -54,9 +54,9 @@
 
 * Dar soporte a la privacidad de usuarios
 
-"Como tendero quiero tener una guía de uso, para saber usar la plataforma móvil."
+## "Como tendero quiero tener una guía de uso, para saber usar la plataforma móvil."
 
-## Criterios de aceptación
+### Criterios de aceptación
 
 * Mostrar texto resumido de la guía.
 
@@ -66,9 +66,9 @@
 
 # Pruebas de aceptación de los criterios de usuario
 
-"Como tendero quiero ver mi inventario de negocio para poder gestionarlo con facilidad."
+## "Como tendero quiero ver mi inventario de negocio para poder gestionarlo con facilidad."
 
-## Escenario 1: Cuando el tendero ya tiene cuenta
+### Escenario 1: Cuando el tendero ya tiene cuenta
 
 Dado que el usuario posee su cuenta creada
 Y validada en el sistema
@@ -77,7 +77,7 @@ Entonces procede a ver su inventario que tiene en el sistema
 Y precios que él ha ingresado con anterioridad
 Y las cantidades de cada producto
 
-## Escenario 2: Cuando el tendero no tiene una cuenta
+### Escenario 2: Cuando el tendero no tiene una cuenta
 
 Dado que el usuario no posee una cuenta creada
 y no se ha validado dentro del sistema
@@ -86,9 +86,9 @@ Entonces procede a crear un usuario con contraseña
 Y se le guarda el usuario
 Y la contraseña dentro del sistema
 
-"Como tendero deseo ver mis apuntes para poder acordarme de cosas puntuales sobre cierto evento que va a ocurrir."
+## "Como tendero deseo ver mis apuntes para poder acordarme de cosas puntuales sobre cierto evento que va a ocurrir."
 
-## Escenario 1: Cuando el tendero tiene una cuenta
+### Escenario 1: Cuando el tendero tiene una cuenta
 
 Dado que el usuario tiene una cuenta
 Y se ha validado su ingreso dentro del sistema
@@ -96,7 +96,7 @@ Cuando ingrese satisfactoriamente
 Entonces procede a ver sus apuntes
 Y ingresar nuevos apuntes
 
-## Escenario 2: Cuando el tendero no tiene una cuenta
+### Escenario 2: Cuando el tendero no tiene una cuenta
 
 Dado que el usuario no se ha registrado
 y el sistema no lo reconoce
@@ -104,10 +104,9 @@ cuándo ingrese con un usuario creado
 entonces saldrá un apartado donde se pueda escribir
 y tomar nota de lo que necesite
 
-"Como tendero anhelo registrarme para poder ser parte de la plataforma
-móvil."
+## "Como tendero anhelo registrarme para poder ser parte de la plataforma móvil."
 
-## Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
+### Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
 
 Dado que el usuario no ha creado su cuenta
 Y no ha registrado su usuario
@@ -115,10 +114,10 @@ Cuando cree su usuario
 Entonces puede ingresar satisfactoriamente
 Y disfrutar de las funciones del sistema
 
-"Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos
+## "Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos
 dentro de ella."
 
-## Escenario 1: Cuando el tendero ha ingresado con anterioridad
+### Escenario 1: Cuando el tendero ha ingresado con anterioridad
 
 Dado que el tendero ha ingresado al aplicativo móvil
 y previamente ingresó sus datos al aplicativo
@@ -126,10 +125,9 @@ cuándo ingrese a la interfaz principal
 entonces aparece un icono para ver el perfil
 y se muestra toda la información del usuario actual
 
-"Como tendero quiero tener una guia de uso, para saber usar la plataforma
-móvil."
+## "Como tendero quiero tener una guia de uso, para saber usar la plataforma móvil."
 
-## Escenario 1: cuando el tendero ha ingresado por primera vez
+### Escenario 1: cuando el tendero ha ingresado por primera vez
 
 Dado que el cliente del sistema no tiene experiencia en uso de aplicativos móviles
 y es su primera vez dentro del sistema
@@ -137,7 +135,7 @@ cuando ingrese al aplicativo por primera vez
 entonces aparece una sencilla guía de uso
 y se da a conocer cada apartado del aplicativo
 
-## Escenario 2: cuando el tendero ha ingresado por segunda vez o más
+### Escenario 2: cuando el tendero ha ingresado por segunda vez o más
 
 Dado que el cliente ya ha ingresado con anterioridad
 Y tiene conocimientos del sistema
