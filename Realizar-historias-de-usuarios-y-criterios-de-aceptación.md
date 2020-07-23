@@ -12,7 +12,7 @@
 
 # Criterios de aceptación de las historias de usuario
 
-## "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
+## 1. "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
 
 ### Criterios de aceptación
 
@@ -22,7 +22,7 @@
 
 * Manejar las cantidades de cada producto gestionando (agregando y quitando cantidades).
 
-## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
+## 2. "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Criterios de aceptación
 
@@ -32,7 +32,7 @@
 
 * Guardar los datos personales registrados por el usuario.
 
-## "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
+## 3. "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
 ### Criterios de aceptación
 
@@ -44,7 +44,7 @@
 .
 * Visualizar la contraseña con puntos.
 
-## "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
+## 4. "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
 
 ### Criterios de aceptación
 
@@ -54,7 +54,7 @@
 
 * Dar soporte a la privacidad de usuarios.
 
-## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
+## 5. "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
 ### Criterios de aceptación
 
@@ -66,7 +66,7 @@
 
 # Pruebas de aceptación de los criterios de usuario
 
-## "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
+## 1. "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
 
 ### Escenario 1: Cuando el tendero ya tiene cuenta
 
@@ -101,7 +101,7 @@
 
 **Y** crea su inventario de negocio (fotos de sus productos, cantidades y precios)
 
-## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
+## 2. "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Escenario 1: Cuando el tendero tiene una cuenta
 
@@ -132,7 +132,7 @@
 
 **E** ingresa nuevos apuntes a la aplicación de eventos por venir con relación a el abastecimiento de productos, visitas de infraestructura o sanidad de su local.
 
-## "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
+## 3. "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
 
 
 ### Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
@@ -149,7 +149,7 @@
 **Y** disfrutar de las funciones del sistema
 
 
-## "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
+## 4. "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
 
 
 ### Escenario 1: Cuando el tendero ha ingresado con anterioridad
@@ -165,7 +165,7 @@
 
 **Y** se muestra toda la información del usuario actual
 
-## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
+## 5. "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
 
 ### Escenario 1: cuando el tendero ha ingresado por primera vez
