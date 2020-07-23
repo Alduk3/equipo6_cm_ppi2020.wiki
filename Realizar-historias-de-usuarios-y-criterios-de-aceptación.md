@@ -4,7 +4,7 @@
 
 * Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local).
 
-* Como tendero, necesita registrarme para poder ser parte de la plataforma móvil.
+* Como tendero, necesita registrarse para poder ser parte de la plataforma móvil.
 
 * Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella.
 
@@ -28,7 +28,7 @@
 
 * Presentar un informe de los apuntes recientes del usuario al ingresar a la plataforma móvil si es que con anterioridad ingresó.
 
-* Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos).
+* Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos, visitas de infraestructura o sanidad a su local).
 
 * Guardar los datos personales registrados por el usuario.
 
@@ -82,6 +82,9 @@
 
 **Y** las cantidades de cada producto
 
+**Y** fotos de cada uno de sus productos registrados
+
+
 ### Escenario 2: Cuando el tendero no tiene una cuenta
 
 **Dado** que el usuario no posee una cuenta creada
@@ -96,6 +99,8 @@
 
 **Y** la contraseña dentro del sistema
 
+**Y** crea su inventario de negocio (fotos de sus productos, cantidades y precios)
+
 ## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Escenario 1: Cuando el tendero tiene una cuenta
@@ -108,7 +113,12 @@
 
 **Entonces** procede a ver sus apuntes
 
-**Y** ingresar nuevos apuntes
+**Y** puede editarlos
+
+**Y** puede borrarlos si ya no son necesarios
+
+**E** ingresa nuevos apuntes a la aplicación de eventos por venir (abastecimiento de productos, visitas acordadas para ver la infraestructura o sanidad de su local)
+
 
 ### Escenario 2: Cuando el tendero no tiene una cuenta
 
@@ -118,11 +128,12 @@
 
 **Cuándo** ingrese con un usuario creado
 
-**Entonces** saldrá un apartado donde se pueda escribir
+**Entonces** aparece un apartado donde puede anotar sus apuntes
 
-**Y** tomar nota de lo que necesite
+**E** ingresa nuevos apuntes a la aplicación de eventos por venir con relación a el abastecimiento de productos, visitas de infraestructura o sanidad de su local.
 
 ## "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
+
 
 ### Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
 
@@ -137,7 +148,9 @@
 
 **Y** disfrutar de las funciones del sistema
 
+
 ## "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
+
 
 ### Escenario 1: Cuando el tendero ha ingresado con anterioridad
 
@@ -154,6 +167,7 @@
 
 ## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
+
 ### Escenario 1: cuando el tendero ha ingresado por primera vez
 
 **Dado** que el cliente del sistema no tiene experiencia en uso de aplicativos móviles
@@ -166,13 +180,14 @@
 
 **Y** se da a conocer cada apartado del aplicativo
 
+
 ### Escenario 2: cuando el tendero ha ingresado por segunda vez o más
 
 **Dado** que el cliente ya ha ingresado con anterioridad
 
 **Y** tiene conocimientos del sistema
 
-**Cuando** ingrese por segunda vez o más
+**Cuando** ingrese por segunda vez o más veces
 
 **Entonces** se muestra en un apartado si quiere hacer la guía de su primera vez dentro del sistema de nuevo.
 
