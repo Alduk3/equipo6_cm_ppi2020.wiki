@@ -137,10 +137,12 @@ y se da a conocer cada apartado del aplicativo
 ### Escenario 2: cuando el tendero ha ingresado por segunda vez o más
 
 **Dado** que el cliente ya ha ingresado con anterioridad
+
 **Y** tiene conocimientos del sistema
+
 **Cuando** ingrese por segunda vez o más
-**Entonces** se muestra en un apartado si quiere hacer la guía de su primera vez
-dentro del sistema de nuevo.
+
+**Entonces** se muestra en un apartado si quiere hacer la guía de su primera vez dentro del sistema de nuevo.
 
 
 
