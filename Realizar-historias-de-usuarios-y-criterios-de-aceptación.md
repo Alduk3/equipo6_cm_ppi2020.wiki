@@ -1,18 +1,18 @@
 # Historias de usuario
 
-* Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local).
+* Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil).
 
 * Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local).
 
-* Como tendero, anhelo registrarme para poder ser parte de la plataforma móvil.
+* Como tendero, necesita registrarme para poder ser parte de la plataforma móvil.
 
-* Como tendero, quiero ingresar a la plataforma móvil para poder ver mis datos dentro de ella.
+* Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella.
 
 * Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil.
 
 # Criterios de aceptación de las historias de usuario
 
-## "Como tendero quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local)"
+## "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
 
 ### Criterios de aceptación
 
@@ -22,29 +22,29 @@
 
 * Manejar las cantidades de cada producto.
 
-## "Como tendero quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)."
+## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Criterios de aceptación
 
 * Presentar un informe de los apuntes del usuario en un apartado de la plataforma móvil.
 
-* Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos)
+* Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos).
 
 * Guardar los datos personales registrados por el usuario.
 
-"Como tendero necesito registrarme para poder ser parte de la plataforma móvil."
+## "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
 
 ### Criterios de aceptación
 
 * Registrar el nombre y la contraseña.
 
-* Confirmar contraseña para mayor seguridad.
+* Visualizar contraseña para mayor seguridad.
 
 * Guardar los datos de usuario y contraseña.
 .
 * Visualizar la contraseña con puntos.
 
-## "Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos dentro de ella."
+## "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
 
 ### Criterios de aceptación
 
@@ -54,7 +54,7 @@
 
 * Dar soporte a la privacidad de usuarios
 
-## "Como tendero quiero tener una guía de uso, para saber usar la plataforma móvil."
+## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
 ### Criterios de aceptación
 
@@ -66,7 +66,7 @@
 
 # Pruebas de aceptación de los criterios de usuario
 
-## "Como tendero quiero ver mi inventario de negocio para poder gestionarlo con facilidad."
+## "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
 
 ### Escenario 1: Cuando el tendero ya tiene cuenta
 
@@ -86,7 +86,7 @@ Entonces procede a crear un usuario con contraseña
 Y se le guarda el usuario
 Y la contraseña dentro del sistema
 
-## "Como tendero deseo ver mis apuntes para poder acordarme de cosas puntuales sobre cierto evento que va a ocurrir."
+## "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
 
 ### Escenario 1: Cuando el tendero tiene una cuenta
 
@@ -104,7 +104,7 @@ cuándo ingrese con un usuario creado
 entonces saldrá un apartado donde se pueda escribir
 y tomar nota de lo que necesite
 
-## "Como tendero anhelo registrarme para poder ser parte de la plataforma móvil."
+## "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
 
 ### Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
 
@@ -114,8 +114,7 @@ Cuando cree su usuario
 Entonces puede ingresar satisfactoriamente
 Y disfrutar de las funciones del sistema
 
-## "Como tendero quiero ingresar a la plataforma móvil para poder ver mis datos
-dentro de ella."
+## "Como tendero, quiere ingresar a la plataforma móvil para poder ver sus datos dentro de ella"
 
 ### Escenario 1: Cuando el tendero ha ingresado con anterioridad
 
@@ -125,7 +124,7 @@ cuándo ingrese a la interfaz principal
 entonces aparece un icono para ver el perfil
 y se muestra toda la información del usuario actual
 
-## "Como tendero quiero tener una guia de uso, para saber usar la plataforma móvil."
+## "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
 ### Escenario 1: cuando el tendero ha ingresado por primera vez
 
