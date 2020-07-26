@@ -2,7 +2,7 @@
 
 * Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil).
 
-* Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local).
+* Como tendero, quiere ver la cantidad de productos agregados de su negocio para poder saber si está todo su inventario en la aplicación.
 
 * Como tendero, necesita registrarse para poder ser parte de la plataforma móvil.
 
@@ -22,15 +22,11 @@
 
 * Manejar las cantidades de cada producto gestionando (agregando y quitando cantidades).
 
-## 2. "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
+## 2. "Como tendero, quiere ver la cantidad de productos agregados de su negocio para poder saber si está todo su inventario en la aplicación"
 
 ### Criterios de aceptación
 
-* Presentar un informe de los apuntes recientes del usuario al ingresar a la plataforma móvil si es que con anterioridad ingresó.
-
-* Tomar nota de eventos que van a suceder (proveedores, abastecimiento de productos, visitas de infraestructura o sanidad a su local).
-
-* Guardar los datos personales registrados por el usuario.
+* Visualizar la cantidad de productos mediante un número natural (contar).
 
 ## 3. "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
@@ -111,26 +107,7 @@
 
 **Cuándo** ingrese satisfactoriamente
 
-**Entonces** procede a ver sus apuntes
-
-**Y** puede editarlos
-
-**Y** puede borrarlos si ya no son necesarios
-
-**E** ingresa nuevos apuntes a la aplicación de eventos por venir (abastecimiento de productos, visitas acordadas para ver la infraestructura o sanidad de su local)
-
-
-### Escenario 2: Cuando el tendero no tiene una cuenta
-
-**Dado** que el usuario no se ha registrado
-
-**Y** el sistema no lo reconoce
-
-**Cuándo** ingrese con un usuario creado
-
-**Entonces** aparece un apartado donde puede anotar sus apuntes
-
-**E** ingresa nuevos apuntes a la aplicación de eventos por venir con relación a el abastecimiento de productos, visitas de infraestructura o sanidad de su local.
+**Entonces** procede a ver la cantidad de productos agregados
 
 ## 3. "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
