@@ -38,7 +38,7 @@
 
 * Registrar el nombre y la contraseña.
 
-* Visualizar contraseña para mayor seguridad en caso tal de que quiere verla si está bien escrita antes de confirmar la cuenta.
+* Visualizar contraseña para mayor seguridad en caso tal de que quiere verla a través de un botón si está bien escrita antes de confirmar la cuenta.
 
 * Guardar los datos de usuario y contraseña.
 .
@@ -50,7 +50,7 @@
 
 * Mostrar el nombre que el usuario eligió para registrarse.
 
-* Visualizar los datos (productos que se están agotando y las nota o apuntes recientes) registrados en la aplicación.
+* Visualizar los datos (productos que se están agotando) registrados en la aplicación.
 
 * Dar soporte a la privacidad de usuarios.
 
@@ -132,7 +132,7 @@
 
 **E** ingresa nuevos apuntes a la aplicación de eventos por venir con relación a el abastecimiento de productos, visitas de infraestructura o sanidad de su local.
 
-## 3. "Como tendero, necesita registrarme para poder ser parte de la plataforma móvil"
+## 3. "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
 
 ### Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
@@ -190,7 +190,5 @@
 **Cuando** ingrese por segunda vez o más veces
 
 **Entonces** se muestra en un apartado si quiere hacer la guía de su primera vez dentro del sistema de nuevo.
-
-
 
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-mapa-de-historia-de-usuarios)
