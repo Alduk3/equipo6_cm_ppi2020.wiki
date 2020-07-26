@@ -97,7 +97,7 @@
 
 **Y** crea su inventario de negocio (fotos de sus productos, cantidades y precios)
 
-## 2. "Como tendero, quiere ver sus apuntes para poder acordarse de cosas puntuales sobre cierto evento que va a ocurrir (Proveedores que lo abastecen de productos o eventos de infraestructura o sanidad de su local)"
+## 2. "Como tendero, quiere ver la cantidad de productos agregados de su negocio para poder saber si está todo su inventario en la aplicación"
 
 ### Escenario 1: Cuando el tendero tiene una cuenta
 
