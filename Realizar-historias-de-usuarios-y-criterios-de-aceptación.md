@@ -168,4 +168,8 @@
 
 **Entonces** se muestra en un apartado si quiere hacer la guía de su primera vez dentro del sistema de nuevo.
 
+***
+
+![](![](https://i.ibb.co/jLCWmGT/ppi1.png))
+
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-mapa-de-historia-de-usuarios)
