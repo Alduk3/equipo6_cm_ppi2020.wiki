@@ -17,7 +17,7 @@
 * [Realizar historias de usuarios y criterios de aceptación](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-historias-de-usuarios-y-criterios-de-aceptaci%C3%B3n)
 * [Hacer mapa de historia de usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-mapa-de-historia-de-usuarios)
 * [Realizar prototipo de baja fidelidad](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-prototipo-de-baja-fidelidad)
-* [Realizar validaciones con 5 usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-validaciones-con-5-usuarios)
+* [Realizar validación con al menos 5 usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-validaci%C3%B3n-con-al-menos-5-usuarios)
 * [Hacer cuadro de objetos aplicando metodología OOUX](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-cuadro-de-objetos-aplicando-metodolog%C3%ADa-OOUX)
 * [Hacer flujo de tareas por funcionalidades](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-flujo-de-tareas-por-funcionalidades)
 * [Implementar prototipo de Alta Fidelidad evidenciando toda la navegabilidad y usabilidad del sistema](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Implementar-prototipo-de-Alta-Fidelidad-evidenciando-toda-la-navegabilidad-y-usabilidad-del-sistema)
