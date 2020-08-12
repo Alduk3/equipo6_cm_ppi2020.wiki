@@ -11,6 +11,10 @@
 ![](https://i.ibb.co/NNNqTm7/Anotaci-n-2020-06-26-082421.png)
 ![](https://i.ibb.co/F3z7R7d/Anotaci-n-2020-06-26-082510.png)
 
+***
+## Validación con usuarios cuadrante 2:
+
+![](https://i.ibb.co/B4v8BDj/5.jpg)
 
 
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Presentar-el-pitch-del-proyecto)
