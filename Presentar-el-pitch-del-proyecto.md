@@ -13,7 +13,7 @@ Se ha observado en la ciudad de Medellín, que los tenderos (dueños de tiendas 
 
 ## Objetivo
 
-Por medio de una aplicación móvil desarrollada en kotlin, se busca facilitar a los tenderos el laborioso trabajo de tener que anotar en un medio físico sus apuntes y su inventario de negocio a través de un medio virtual como lo es una aplicación para un dispositivo móvil.
+Por medio de una aplicación web, se busca facilitar a los tenderos el laborioso trabajo de tener que anotar en un medio físico sus apuntes y su inventario de negocio a través de un medio virtual como lo es una aplicación para un dispositivo móvil.
 
 ## Solución propuesta de valor
 
