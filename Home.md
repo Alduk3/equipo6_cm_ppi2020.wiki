@@ -47,8 +47,6 @@
 
 * [Definir los servicios de Backend que se deben implementar de acuerdo con las reglas de negocio (objetos JSON)](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Definir-los-servicios-de-Backend-que-se-deben-implementar-de-acuerdo-con-las-reglas-de-negocio-(objetos-JSON))
 
-* [Realizar validación con al menos 5 usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-validaci%C3%B3n-con-al-menos-5-usuarios)
-
 * [Hacer cuadro de objetos aplicando metodología OOUX](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-cuadro-de-objetos-aplicando-metodolog%C3%ADa-OOUX)
 
 * [Diseño del modelo lógico de datos](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Dise%C3%B1o-del-modelo-l%C3%B3gico-de-datos)
