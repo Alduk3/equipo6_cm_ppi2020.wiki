@@ -27,7 +27,7 @@
 # Cuadrante #3
 
 ***
-* [Realizar historias de usuarios y criterios de aceptación](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-historias-de-usuarios-y-criterios-de-aceptaci%C3%B3n)
+* [Realizar historias de usuarios y criterios de aceptación](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Implementaci%C3%B3n-en-el-Frontend-haciendo-uso-de-ReactJS-evidenciando-la-navegaci%C3%B3n-de-acuerdo-con-el-prototipo-de-alta-fidelidad)
 * [Hacer mapa de historia de usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-mapa-de-historia-de-usuarios)
 * [Realizar prototipo de baja fidelidad](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-prototipo-de-baja-fidelidad)
 * [Realizar validación con al menos 5 usuarios](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-validaci%C3%B3n-con-al-menos-5-usuarios)
