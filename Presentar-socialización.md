@@ -23,9 +23,9 @@ Si se tiene presente este escenario, ¿Cuál es nuestro objetivo?, pues es ayuda
 
 Facilitarle el trabajo que desempeña el usuario, en su organización de inventario, ayudando de manera solidaria a que no tenga que agrupar su inventario en papel, sino en algo abstracto como puede ser que esté en la virtualidad, pero de manera que lo pueda ver en el mundo real, por medio de un celular.
 
-## Soluciones actuales 
+## Prototipo de alta fidelidad
 
-En la actualidad existen diversas aplicaciones con el fin de ordenar y gestionar un inventario, el problema es que estas aplicaciones van dedicadas a un uso industrial, siendo usadas en almacenes grandes, además de que no son sencillas de usar, como por ejemplo Retail Inventory.
-La diferencia de nuestro aplicativo es que maneja una interfaz sencilla y de buen entendimiento, además de ser accesible para todo tipo de público, en especial los tenderos, quienes carecen de una aplicación similar a la nuestra.
+ 
+
 
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)
