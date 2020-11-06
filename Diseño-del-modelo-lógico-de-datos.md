@@ -1,8 +1,8 @@
-# Modelo lógico de datos
+# Modelos lógicos de datos
 
 ![](https://i.ibb.co/t4jQk94/Modelo-l-gico-de-datos.jpg)
 
-# Modelo lógico de datos en MySQL
+***
 
 ![](https://i.ibb.co/KNH5VV0/Modelo-l-gico-en-My-SQL.jpg)
 
