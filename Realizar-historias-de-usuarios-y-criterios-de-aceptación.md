@@ -172,4 +172,69 @@
 
 ![](https://i.ibb.co/852YJqy/image.png)
 
+# Mapa de historias de usuarios
+
+***
+
+![](https://ibb.co/FwxCYLL)
+![](https://i.ibb.co/7SJ1RKg/34bbc182-c17a-49ce-a588-9753f6583022.jpg)
+
+# Prototipo de baja fidelidad
+
+[Prototipo de baja fidelidad](https://marvelapp.com/prototype/127050dj/screen/71353814)
+
+## Validación con usuarios cuadrante 2:
+
+![](https://i.ibb.co/B4v8BDj/5.jpg)
+
+# Cuadro de objetos de la metodología OOUX
+
+***
+
+![](https://i.ibb.co/M6ZfrZF/ab825c64-9f0a-45bb-a4fe-8dce0fed70fc.jpg)
+
+# Flujo de tareas por funcionalidades
+
+***
+
+![](https://i.ibb.co/Smwr87p/0fb0164b-1569-43c0-a3c9-1ceb24735d8f.jpg)
+![](https://i.ibb.co/QmY5Yk7/cfbfb92e-7039-4a8b-9d61-981e66c71ce3.jpg)
+![](https://i.ibb.co/XkbfYWF/b9fc6bbd-4338-4260-ab7e-31b0079ed9c0.jpg)
+![](https://i.ibb.co/mCjyKcV/c065db2e-e25d-4d14-a6ee-a06c47f5d1cc.jpg)
+![](https://i.ibb.co/G7nxYVh/ffb307b2-4bfa-43d3-a9d5-578f2b600728.jpg)
+
+
+# Prototipo de alta fidelidad
+
+[Prototipo de alta fidelidad](https://xd.adobe.com/view/952cd5b8-4373-4ce6-abd6-d0633c69a87a-c07f/?fullscreen&hints=off)
+
+# Socialización del cuadrante 2
+
+## Presentación
+
+Buenos días damas y caballeros del jurado y del público presente. Junto a mis compañeros, Juan Pablo Bolivar, Jerson Alvarez, Sebastian Gallego y el presente, Alejandro Duque. Presentamos nuestro proyecto TenderNote.
+
+## Antecedentes
+
+A lo largo de nuestra experiencia como clientes de tenderos, hemos visto que ellos anotan en un cuaderno o libreta, sus apuntes que contienen el número de cantidades y precios de ciertos productos del inventario de su negocio, asimismo pequeñas notas puntuales como, por ejemplo, cuando llega cierto abastecimiento de productos para su negocio de sus proveedores. El análisis al cual llegamos es que utilizan un medio físico, el cual es factible su pérdida y que cualquier persona puede vulnerar su seguridad, generando inseguridad en él, y haciéndolo perder valiosa información de su negocio, también se corre el riesgo de pérdida o daño en el medio físico, lo que ocasiona un desastre en las cuentas y notas.
+
+## Problemática
+
+Se ha observado en la ciudad de Medellín, que los tenderos (dueños de tiendas de barrio) y dueños de negocios independientes están desmodernizados esto se puede evidenciar en el actual medio físico que utilizan para anotar sus apuntes (libretas o cuadernos), que causa que no se tenga un medio seguro donde se almacenen los datos que se apuntan o guardan, dando lugar a que se puedan perder o que no se tenga un orden actualizado de los datos, por ello surge la necesidad de que se modernicen a un medio virtual. 
+
+## Objetivo
+
+Por medio de una aplicación web, se busca facilitar a los tenderos el laborioso trabajo de tener que anotar en un medio físico sus apuntes y su inventario de negocio a través de un medio virtual como lo es una aplicación para un dispositivo móvil.
+
+## Solución propuesta de valor
+
+Si se tiene presente este escenario, ¿Cuál es nuestro objetivo?, pues es ayudar a los tenderos de la ciudad de Medellín, 
+¿Cómo lo vamos a lograr?, desde una manera integral, pues, se va a lograr a través de un enfoque, el  cual es:
+
+Facilitarle el trabajo que desempeña el usuario, en su organización de inventario, ayudando de manera solidaria a que no tenga que agrupar su inventario en papel, sino en algo abstracto como puede ser que esté en la virtualidad, pero de manera que lo pueda ver en el mundo real, por medio de un celular.
+
+## Prototipo de alta fidelidad
+
+[Prototipo](https://xd.adobe.com/view/952cd5b8-4373-4ce6-abd6-d0633c69a87a-c07f/?fullscreen&hints=off)
+
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Hacer-mapa-de-historia-de-usuarios)
