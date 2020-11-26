@@ -12,7 +12,7 @@
 ![](https://i.imgur.com/Qlv4grU.png)
 ![](https://i.imgur.com/zqEeWJf.png)
 ![](https://i.imgur.com/cd4ijrm.png)
-
+## Tablas de la base de datos
 ![](https://i.imgur.com/11J5gXT.png)
 ![](https://i.imgur.com/jjCPCkP.png)
 ![](https://i.imgur.com/r48ACpu.png)
