@@ -2,14 +2,14 @@
 
 ***
 
-* [Definir título del proyecto](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Definir-t%C3%ADtulo-del-proyecto)
+* [Actividades del cuadrante 1](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Definir-t%C3%ADtulo-del-proyecto)
 
 ***
 # Cuadrante #2
 
 ***
 
-* [Realizar historias de usuarios y criterios de aceptación](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-historias-de-usuarios-y-criterios-de-aceptaci%C3%B3n)
+* [Actividades del cuadrante 2](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-historias-de-usuarios-y-criterios-de-aceptaci%C3%B3n)
 
 # Cuadrante #3
 
