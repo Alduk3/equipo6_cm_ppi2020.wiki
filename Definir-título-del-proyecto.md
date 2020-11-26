@@ -36,7 +36,7 @@ Se ha observado en la ciudad de Medellín, que los tenderos (dueños de tiendas 
 # Validación con 5 usuarios
 
 ***
-# Validación con usuarios cuadrante 1:
+## Validación con usuarios cuadrante 1:
 
 ![](https://i.ibb.co/fqVtF0r/Anotaci-n-2020-06-26-091257.png)
 ![](https://i.ibb.co/7XLC8vx/Anotaci-n-2020-06-26-082245.png)
