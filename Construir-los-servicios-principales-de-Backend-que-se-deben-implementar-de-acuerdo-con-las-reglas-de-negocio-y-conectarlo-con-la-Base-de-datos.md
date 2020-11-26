@@ -8,10 +8,12 @@
 ![](https://i.imgur.com/uiquA3J.png)
 ![](https://i.imgur.com/onnFi2A.png)
 
+
 ## Métodos de la tabla notificaciones
 ![](https://i.imgur.com/SwmCmIE.png)
 ![](https://i.imgur.com/PHAVIjR.png)
 ![](https://i.imgur.com/gQVEg0d.png)
+
 
 ## Métodos de la tabla Producto
 ![](https://i.imgur.com/oP6tM0z.png)
@@ -21,6 +23,7 @@
 ![](https://i.imgur.com/7eOu5yT.png)
 ![](https://i.imgur.com/iAHLjd6.png)
 
+
 ## Métodos de la tabla salidas
 ![](https://i.imgur.com/UcdRqAE.png)
 ![](https://i.imgur.com/iH3auMe.png)
@@ -28,10 +31,12 @@
 ![](https://i.imgur.com/5YMpBu0.png)
 ![](https://i.imgur.com/GCAvnHW.png)
 
+
 ## Métodos de la tabla stock
 ![](https://i.imgur.com/tsXCBmG.png)
 ![](https://i.imgur.com/IVCK5xN.png)
 ![](https://i.imgur.com/8JKnHSB.png)
+
 
 ## Métodos de la tabla usuario
 ![](https://i.imgur.com/3qb7uQF.png)
@@ -39,6 +44,7 @@
 ![](https://i.imgur.com/xRDFuiQ.png)
 ![](https://i.imgur.com/ZbwsOgW.png)
 ![](https://i.imgur.com/piJCbay.png)
+
 
 ## Métodos de la tabla ventas
 ![](https://i.imgur.com/2ztKt5C.png)
