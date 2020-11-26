@@ -1,4 +1,7 @@
 # Base de datos con MySQL
+
+***
+
 ## Script de la base de datos
 ![](https://i.imgur.com/SzPhADL.png)
 ![](https://i.imgur.com/nO7xYc1.png)
