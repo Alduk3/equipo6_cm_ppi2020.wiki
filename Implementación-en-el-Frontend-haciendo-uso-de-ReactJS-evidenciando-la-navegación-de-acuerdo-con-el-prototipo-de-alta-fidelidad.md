@@ -108,7 +108,7 @@
 ![](https://i.imgur.com/0QSJiuB.png)
 
 
-## Validación con usuarios cuadrante 3:
+# Validación con usuarios cuadrante 3:
 ![](https://i.ibb.co/rkSDp4r/Validaci-n-3.jpg)
 
 
