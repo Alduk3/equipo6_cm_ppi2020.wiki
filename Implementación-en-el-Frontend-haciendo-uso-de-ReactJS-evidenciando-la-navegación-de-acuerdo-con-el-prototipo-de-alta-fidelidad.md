@@ -1,7 +1,12 @@
 # Implementación en el Froentend con ReactJs del prototipo de alta fidelidad
+
+***
+
 [Despliegue del FrontEnd](https://o3szu.csb.app/)
 
 # Modelo entidad relación
+
+***
 
 ![](https://i.ibb.co/HgTpvqZ/Diagrama-de-relaci-n-entre-entidades.jpg)
 
@@ -18,6 +23,8 @@
 
 # Modelos lógicos de datos
 
+***
+
 ![](https://i.ibb.co/t4jQk94/Modelo-l-gico-de-datos.jpg)
 
 ***
@@ -25,6 +32,9 @@
 ![](https://i.ibb.co/KNH5VV0/Modelo-l-gico-en-My-SQL.jpg)
 
 # Base de datos con MySQL
+
+***
+
 ## Script de la base de datos
 ![](https://i.imgur.com/SzPhADL.png)
 ![](https://i.imgur.com/nO7xYc1.png)
@@ -55,6 +65,7 @@
 # Servicios principales de Backend con las reglas de negocio conectado con la base de datos
 
 ***
+
 ## Métodos de la tabla ingresos
 ![](https://i.imgur.com/GSpjLMY.png)
 ![](https://i.imgur.com/kAQn8yp.png)
@@ -109,6 +120,9 @@
 
 
 # Validación con usuarios cuadrante 3:
+
+***
+
 ![](https://i.ibb.co/rkSDp4r/Validaci-n-3.jpg)
 
 
