@@ -24,6 +24,6 @@
 ![](https://i.imgur.com/lE2qiuo.png)
 ![](https://i.imgur.com/hvVuMo7.png)
 ![](https://i.imgur.com/1ko8DES.png)
-![](https://i.imgur.com/1ko8DES.png)
+![](https://i.imgur.com/qH6CqtC.png)
 
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Construir-los-servicios-principales-de-Backend-que-se-deben-implementar-de-acuerdo-con-las-reglas-de-negocio-y-conectarlo-con-la-Base-de-datos)
