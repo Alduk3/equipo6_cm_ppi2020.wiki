@@ -4,7 +4,6 @@
 
 * [Actividades del cuadrante 1](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Actividades-del-cuadrante-1)
 
-***
 # Cuadrante #2
 
 ***
