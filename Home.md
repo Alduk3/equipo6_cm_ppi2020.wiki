@@ -9,7 +9,7 @@
 
 ***
 
-* [Actividades del cuadrante 2](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-historias-de-usuarios-y-criterios-de-aceptaci%C3%B3n)
+* [Actividades del cuadrante 2](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Actividades-del-cuadrante-2)
 
 # Cuadrante #3
 
