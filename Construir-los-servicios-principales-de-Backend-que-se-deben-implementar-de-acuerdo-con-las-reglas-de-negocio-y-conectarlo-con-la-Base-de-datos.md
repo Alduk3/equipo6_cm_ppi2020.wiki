@@ -27,5 +27,15 @@
 ![](https://i.imgur.com/IVCK5xN.png)
 ![](https://i.imgur.com/8JKnHSB.png)
 --------
-
+![](https://i.imgur.com/3qb7uQF.png)
+![](https://i.imgur.com/HV7qy2M.png)
+![](https://i.imgur.com/xRDFuiQ.png)
+![](https://i.imgur.com/ZbwsOgW.png)
+![](https://i.imgur.com/piJCbay.png)
+-----
+![](https://i.imgur.com/2ztKt5C.png)
+![](https://i.imgur.com/tolOh8J.png)
+![](https://i.imgur.com/JZluE9l.png)
+![](https://i.imgur.com/Y0Q2cNY.png)
+![](https://i.imgur.com/0QSJiuB.png)
 [Home](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki)⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[siguiente >](https://github.com/Alduk3/equipo6_cm_ppi2020/wiki/Realizar-validaci%C3%B3n-con-al-menos-5-usuarios)
