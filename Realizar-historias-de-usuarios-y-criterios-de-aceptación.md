@@ -1,5 +1,7 @@
 # Historias de usuario
 
+***
+
 * Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil).
 
 * Como tendero, quiere ver la cantidad de productos agregados de su negocio para poder saber si está todo su inventario en la aplicación.
@@ -16,6 +18,8 @@
 
 # Criterios de aceptación
 
+***
+
 * Visualizar cada artículo mediante una foto que el usuario toma en su dispositivo móvil o la sube desde su galería de fotos.
 
 * Visualizar el precio de los artículos.
@@ -26,11 +30,15 @@
 
 # Criterios de aceptación
 
+***
+
 * Visualizar la cantidad de productos mediante un número natural (contar).
 
 ## 3. "Como tendero, necesita registrarse para poder ser parte de la plataforma móvil"
 
 # Criterios de aceptación
+
+***
 
 * Registrar el nombre y la contraseña.
 
@@ -44,6 +52,8 @@
 
 # Criterios de aceptación
 
+***
+
 * Mostrar el nombre que el usuario eligió para registrarse.
 
 * Visualizar los datos (productos que se están agotando) registrados en la aplicación.
@@ -53,6 +63,8 @@
 ## 5. "Como tendero, quiere tener una guía de uso para saber usar la plataforma móvil"
 
 # Criterios de aceptación
+
+***
 
 * Mostrar texto resumido de la guía.
 
@@ -65,6 +77,8 @@
 ## 1. "Como tendero, quiere ver su inventario de negocio para poder gestionarlo (editar, agregar y borrar un producto de su local dentro de la aplicación móvil)"
 
 # Escenario 1: Cuando el tendero ya tiene cuenta
+
+***
 
 **Dado** que el usuario posee su cuenta creada
 
@@ -82,6 +96,8 @@
 
 
 # Escenario 2: Cuando el tendero no tiene una cuenta
+
+***
 
 **Dado** que el usuario no posee una cuenta creada
 
@@ -101,6 +117,8 @@
 
 # Escenario 1: Cuando el tendero tiene una cuenta
 
+***
+
 **Dado** que el usuario tiene una cuenta
 
 **Y** se ha validado su ingreso dentro del sistema
@@ -114,6 +132,7 @@
 
 # Escenario 1: Cuando el tendero no tiene una cuenta registrada dentro del sistema
 
+***
 
 **Dado** que el usuario no ha creado su cuenta
 
@@ -131,6 +150,7 @@
 
 # Escenario 1: Cuando el tendero ha ingresado con anterioridad
 
+***
 
 **Dado** que el tendero ha ingresado al aplicativo móvil
 
@@ -147,6 +167,8 @@
 
 # Escenario 1: cuando el tendero ha ingresado por primera vez
 
+***
+
 **Dado** que el cliente del sistema no tiene experiencia en uso de aplicativos móviles
 
 **Y** es su primera vez dentro del sistema
@@ -159,6 +181,8 @@
 
 
 # Escenario 2: cuando el tendero ha ingresado por segunda vez o más
+
+***
 
 **Dado** que el cliente ya ha ingresado con anterioridad
 
@@ -181,9 +205,13 @@
 
 # Prototipo de baja fidelidad
 
+***
+
 [Prototipo de baja fidelidad](https://marvelapp.com/prototype/127050dj/screen/71353814)
 
 # Validación con usuarios cuadrante 2:
+
+***
 
 ![](https://i.ibb.co/B4v8BDj/5.jpg)
 
@@ -206,27 +234,41 @@
 
 # Prototipo de alta fidelidad
 
+***
+
 [Prototipo de alta fidelidad](https://xd.adobe.com/view/952cd5b8-4373-4ce6-abd6-d0633c69a87a-c07f/?fullscreen&hints=off)
 
 # Socialización del cuadrante 2
 
+***
+
 # Presentación
+
+***
 
 Buenos días damas y caballeros del jurado y del público presente. Junto a mis compañeros, Juan Pablo Bolivar, Jerson Alvarez, Sebastian Gallego y el presente, Alejandro Duque. Presentamos nuestro proyecto TenderNote.
 
 # Antecedentes
 
+***
+
 A lo largo de nuestra experiencia como clientes de tenderos, hemos visto que ellos anotan en un cuaderno o libreta, sus apuntes que contienen el número de cantidades y precios de ciertos productos del inventario de su negocio, asimismo pequeñas notas puntuales como, por ejemplo, cuando llega cierto abastecimiento de productos para su negocio de sus proveedores. El análisis al cual llegamos es que utilizan un medio físico, el cual es factible su pérdida y que cualquier persona puede vulnerar su seguridad, generando inseguridad en él, y haciéndolo perder valiosa información de su negocio, también se corre el riesgo de pérdida o daño en el medio físico, lo que ocasiona un desastre en las cuentas y notas.
 
 # Problemática
+
+***
 
 Se ha observado en la ciudad de Medellín, que los tenderos (dueños de tiendas de barrio) y dueños de negocios independientes están desmodernizados esto se puede evidenciar en el actual medio físico que utilizan para anotar sus apuntes (libretas o cuadernos), que causa que no se tenga un medio seguro donde se almacenen los datos que se apuntan o guardan, dando lugar a que se puedan perder o que no se tenga un orden actualizado de los datos, por ello surge la necesidad de que se modernicen a un medio virtual. 
 
 # Objetivo
 
+***
+
 Por medio de una aplicación web, se busca facilitar a los tenderos el laborioso trabajo de tener que anotar en un medio físico sus apuntes y su inventario de negocio a través de un medio virtual como lo es una aplicación para un dispositivo móvil.
 
 # Solución propuesta de valor
+
+***
 
 Si se tiene presente este escenario, ¿Cuál es nuestro objetivo?, pues es ayudar a los tenderos de la ciudad de Medellín, 
 ¿Cómo lo vamos a lograr?, desde una manera integral, pues, se va a lograr a través de un enfoque, el  cual es:
@@ -234,6 +276,8 @@ Si se tiene presente este escenario, ¿Cuál es nuestro objetivo?, pues es ayuda
 Facilitarle el trabajo que desempeña el usuario, en su organización de inventario, ayudando de manera solidaria a que no tenga que agrupar su inventario en papel, sino en algo abstracto como puede ser que esté en la virtualidad, pero de manera que lo pueda ver en el mundo real, por medio de un celular.
 
 # Prototipo de alta fidelidad
+
+***
 
 [Prototipo](https://xd.adobe.com/view/952cd5b8-4373-4ce6-abd6-d0633c69a87a-c07f/?fullscreen&hints=off)
 
